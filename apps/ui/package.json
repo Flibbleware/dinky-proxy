@@ -29,7 +29,7 @@
     "zod": "^4.6.5"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.10",
+    "@biomejs/biome": "^2.6.10",
     "@playwright/test": "1.63.0",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/router-cli": "^1.167.41",
